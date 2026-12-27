@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-arabic: "IBM Plex Sans Arabic", "DM Sans", system-ui, sans-serif;
+  --color-brand: #004E9A;
+  --color-brand-dark: #003A73;
+  --color-ink: #1D1D1B;
+  --color-surface: #F5F7FA;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html[dir="rtl"] body {
+  font-family: "IBM Plex Sans Arabic", "DM Sans", system-ui, sans-serif;
+}
+
+body {
+  font-family: "DM Sans", system-ui, sans-serif;
+  background-color: #F5F7FA;
+  color: #1D1D1B;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
