@@ -1,0 +1,8 @@
+{
+  "name": "Remix GE - Mon Espace Mutuelle Web",
+  "description": "Portail salarié de suivi des demandes et remboursements mutuelle avec mode kiosque, tableaux de bord analytiques et administration sécurisée des fichiers EMPLOYES.xlsx et MUTUELLE.csv.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
